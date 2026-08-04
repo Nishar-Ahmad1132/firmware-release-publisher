@@ -1,0 +1,24 @@
+# Node dependencies
+node_modules/
+
+# DuckDB database files
+releases.duckdb
+*.duckdb
+*.duckdb.wal
+
+# Generated output files
+reports/publications.actual.txt
+publications.actual.txt
+
+# Gateway runtime data
+distribution-gateway/data/*.json
+distribution-gateway/data/*.db
+!distribution-gateway/data/.gitkeep
+
+# Local keys
+keys/
+
+# Logs and OS noise
+*.log
+npm-debug.log*
+.DS_Store
